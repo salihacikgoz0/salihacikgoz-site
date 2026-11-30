@@ -14,7 +14,7 @@
     "purchases": 0
    },
    "2026-11": {
-    "spend": 9812.21,
+    "spend": 10434.38,
     "revenue": 79304.45,
     "purchases": 23
    }
@@ -33,9 +33,9 @@
     "purchases": 72
    },
    "2026-11": {
-    "spend": 69107.65,
-    "revenue": 660165.63,
-    "purchases": 827
+    "spend": 71747.42,
+    "revenue": 690870.15,
+    "purchases": 868
    }
   },
   "189add819c4a": {
@@ -64,9 +64,9 @@
     "purchases": 119
    },
    "2026-11": {
-    "spend": 16627.31,
-    "revenue": 101799.2,
-    "purchases": 376
+    "spend": 17230.74,
+    "revenue": 102579.42,
+    "purchases": 382
    }
   },
   "b6850606e855": {
@@ -88,9 +88,9 @@
     "purchases": 0
    },
    "2026-11": {
-    "spend": 185.1,
-    "revenue": 0,
-    "purchases": 0
+    "spend": 321.77,
+    "revenue": 2997,
+    "purchases": 3
    }
   },
   "03db358f0a29": {
@@ -112,9 +112,9 @@
     "purchases": 87
    },
    "2026-11": {
-    "spend": 23190.63,
-    "revenue": 80657.64,
-    "purchases": 173
+    "spend": 23700.48,
+    "revenue": 82511.21,
+    "purchases": 178
    }
   },
   "3fc3b49bc9da": {
@@ -124,9 +124,9 @@
     "purchases": 80
    },
    "2026-11": {
-    "spend": 14006.76,
-    "revenue": 66495.27,
-    "purchases": 153
+    "spend": 14606.75,
+    "revenue": 67803.52,
+    "purchases": 156
    }
   },
   "00ad4bac5b22": {
@@ -136,9 +136,9 @@
     "purchases": 15
    },
    "2026-11": {
-    "spend": 14793.01,
-    "revenue": 50135.12,
-    "purchases": 86
+    "spend": 15481.5,
+    "revenue": 54537.38,
+    "purchases": 92
    }
   },
   "ea8cbf3c8ef7": {
@@ -148,9 +148,9 @@
     "purchases": 82
    },
    "2026-11": {
-    "spend": 42508.74,
-    "revenue": 345020.11,
-    "purchases": 476
+    "spend": 44100.88,
+    "revenue": 352570.04,
+    "purchases": 489
    }
   },
   "f7f364338f6a": {
@@ -172,9 +172,9 @@
     "purchases": 1230
    },
    "2026-11": {
-    "spend": 153543.93,
-    "revenue": 4330447.33,
-    "purchases": 4699
+    "spend": 159936.14,
+    "revenue": 4452371.92,
+    "purchases": 4856
    }
   },
   "1690dd59a42d": {
@@ -196,7 +196,7 @@
     "purchases": 0
    },
    "2026-11": {
-    "spend": 2925.56,
+    "spend": 3220.61,
     "revenue": 25691.61,
     "purchases": 31
    }
@@ -208,9 +208,9 @@
     "purchases": 4852
    },
    "2026-11": {
-    "spend": 403445.87,
-    "revenue": 8944649.82,
-    "purchases": 12975
+    "spend": 419803.42,
+    "revenue": 9127825.92,
+    "purchases": 13235
    }
   },
   "24af7596d023": {
@@ -306,9 +306,9 @@
     "purchases": 403
    },
    "2026-11": {
-    "spend": 66382.2,
-    "revenue": 946719.93,
-    "purchases": 1341
+    "spend": 69745.25,
+    "revenue": 986874.6,
+    "purchases": 1381
    }
   },
   "530fd6a926b5": {
@@ -330,7 +330,7 @@
     "purchases": 11
    },
    "2026-11": {
-    "spend": 27594.62,
+    "spend": 28984.5,
     "revenue": 41640.19,
     "purchases": 46
    }
@@ -357,8 +357,8 @@
    },
    "2026-11": {
     "spend": 46060.57,
-    "revenue": 971145.86,
-    "purchases": 1126
+    "revenue": 978305.21,
+    "purchases": 1135
    }
   },
   "db5997be8932": {
@@ -368,7 +368,7 @@
     "purchases": 1
    },
    "2026-11": {
-    "spend": 14342.67,
+    "spend": 14931.36,
     "revenue": 8990,
     "purchases": 5
    }
@@ -380,9 +380,9 @@
     "purchases": 555
    },
    "2026-11": {
-    "spend": 53766.46,
-    "revenue": 572475.39,
-    "purchases": 1674
+    "spend": 55644.02,
+    "revenue": 589514.69,
+    "purchases": 1733
    }
   },
   "bc4ee18dad74": {
@@ -411,9 +411,9 @@
     "purchases": 5
    },
    "2026-11": {
-    "spend": 5192.01,
-    "revenue": 186377.61,
-    "purchases": 201
+    "spend": 5683.27,
+    "revenue": 204936.73,
+    "purchases": 224
    }
   },
   "ef875e5928d7": {
@@ -423,9 +423,9 @@
     "purchases": 22
    },
    "2026-11": {
-    "spend": 8529.6,
-    "revenue": 76476.58,
-    "purchases": 163
+    "spend": 8974.4,
+    "revenue": 79623.01,
+    "purchases": 170
    }
   },
   "7902cc48360c": {
@@ -435,9 +435,9 @@
     "purchases": 618
    },
    "2026-11": {
-    "spend": 33613.75,
-    "revenue": 711408.52,
-    "purchases": 1632
+    "spend": 35096.83,
+    "revenue": 734505.09,
+    "purchases": 1687
    }
   },
   "ccdf11274b3f": {
@@ -447,9 +447,9 @@
     "purchases": 348
    },
    "2026-11": {
-    "spend": 63325.0,
-    "revenue": 589848.71,
-    "purchases": 719
+    "spend": 65290.14,
+    "revenue": 601056.42,
+    "purchases": 735
    }
   },
   "b0c607080174": {
@@ -459,9 +459,9 @@
     "purchases": 188
    },
    "2026-11": {
-    "spend": 21850.28,
-    "revenue": 553615.41,
-    "purchases": 1075
+    "spend": 22724.1,
+    "revenue": 560256.24,
+    "purchases": 1093
    }
   },
   "4792c4880b4e": {
@@ -471,9 +471,9 @@
     "purchases": 382
    },
    "2026-11": {
-    "spend": 30204.92,
-    "revenue": 1054402.21,
-    "purchases": 1005
+    "spend": 32087.99,
+    "revenue": 1087765.72,
+    "purchases": 1029
    }
   },
   "c1fc5fb3495a": {
@@ -574,7 +574,7 @@
     "purchases": 11
    },
    "2026-11": {
-    "spend": 7858.01,
+    "spend": 8190.53,
     "revenue": 24657.8,
     "purchases": 34
    }
@@ -586,9 +586,9 @@
     "purchases": 1483
    },
    "2026-11": {
-    "spend": 56766.84,
-    "revenue": 1706015.46,
-    "purchases": 4081
+    "spend": 58385.41,
+    "revenue": 1763604.41,
+    "purchases": 4201
    }
   },
   "ceeb0d1cdc17": {
@@ -598,9 +598,9 @@
     "purchases": 822
    },
    "2026-11": {
-    "spend": 322569.56,
-    "revenue": 2889522.93,
-    "purchases": 2623
+    "spend": 333844.92,
+    "revenue": 2947339.2,
+    "purchases": 2678
    }
   },
   "d8fd753208aa": {
@@ -617,9 +617,9 @@
     "purchases": 103
    },
    "2026-11": {
-    "spend": 18880.76,
-    "revenue": 212206.92,
-    "purchases": 326
+    "spend": 19599.78,
+    "revenue": 227584.92,
+    "purchases": 348
    }
   },
   "4e49e344fe3d": {
@@ -629,9 +629,9 @@
     "purchases": 402
    },
    "2026-11": {
-    "spend": 35846.78,
-    "revenue": 655482.26,
-    "purchases": 864
+    "spend": 37216.76,
+    "revenue": 672505.46,
+    "purchases": 887
    }
   },
   "8aa7a148a018": {
@@ -667,30 +667,30 @@
   },
   "0e1be49ec301": {
    "2026-11": {
-    "spend": 13971.23,
-    "revenue": 502100.07,
-    "purchases": 213
+    "spend": 14778.52,
+    "revenue": 523309.17,
+    "purchases": 222
    }
   },
   "12160eb28945": {
    "2026-11": {
-    "spend": 1548.62,
+    "spend": 1631.12,
     "revenue": 49116.03,
     "purchases": 20
    }
   },
   "83bf105ac6ef": {
    "2026-11": {
-    "spend": 11484.93,
-    "revenue": 56281.3,
-    "purchases": 93
+    "spend": 12099.56,
+    "revenue": 61982.7,
+    "purchases": 103
    }
   },
   "3cbe359b0185": {
    "2026-11": {
-    "spend": 11123.35,
-    "revenue": 56706.9,
-    "purchases": 145
+    "spend": 11804.36,
+    "revenue": 57304.9,
+    "purchases": 147
    }
   },
   "31a014fb82b7": {
@@ -716,30 +716,30 @@
   },
   "16dad9d112cf": {
    "2026-11": {
-    "spend": 6754.59,
-    "revenue": 26085.39,
-    "purchases": 17
+    "spend": 9272.75,
+    "revenue": 27559.77,
+    "purchases": 19
    }
   },
   "0b59e5ce5a95": {
    "2026-11": {
-    "spend": 3966.79,
+    "spend": 4128.68,
     "revenue": 2175.82,
     "purchases": 2
    }
   },
   "af885b94b9f1": {
    "2026-11": {
-    "spend": 128572.74,
-    "revenue": 890157.86,
-    "purchases": 876
+    "spend": 133197.87,
+    "revenue": 892711.48,
+    "purchases": 879
    }
   },
   "82d9e8d35f26": {
    "2026-11": {
-    "spend": 6874.89,
-    "revenue": 7350,
-    "purchases": 8
+    "spend": 8428.0,
+    "revenue": 9160.04,
+    "purchases": 12
    }
   },
   "7716f5fd49a0": {
@@ -751,42 +751,42 @@
   },
   "22a5289ec5ef": {
    "2026-11": {
-    "spend": 3352.28,
+    "spend": 3897.22,
     "revenue": 0,
     "purchases": 0
    }
   },
   "eebd5b8a8e82": {
    "2026-11": {
-    "spend": 9188.67,
+    "spend": 9677.8,
     "revenue": 20655,
     "purchases": 13
    }
   },
   "0a4290a085f7": {
    "2026-11": {
-    "spend": 3280.12,
-    "revenue": 19105.62,
-    "purchases": 26
+    "spend": 3846.19,
+    "revenue": 23754.76,
+    "purchases": 33
    }
   },
   "b9efbae8f210": {
    "2026-11": {
-    "spend": 11709.62,
-    "revenue": 23116.23,
-    "purchases": 51
+    "spend": 12614.63,
+    "revenue": 26785.23,
+    "purchases": 59
    }
   },
   "679abf6aa256": {
    "2026-11": {
-    "spend": 4191.21,
+    "spend": 4812.75,
     "revenue": 26343.86,
     "purchases": 12
    }
   },
   "cd29e16a4342": {
    "2026-11": {
-    "spend": 2682.72,
+    "spend": 2683.95,
     "revenue": 9369.77,
     "purchases": 8
    }
@@ -800,30 +800,30 @@
   },
   "3acb236feab0": {
    "2026-11": {
-    "spend": 1581.43,
+    "spend": 1843.54,
     "revenue": 1260,
     "purchases": 2
    }
   },
   "2bf7b0299128": {
    "2026-11": {
-    "spend": 2307.18,
-    "revenue": 3829.33,
-    "purchases": 10
+    "spend": 3126.56,
+    "revenue": 6150.18,
+    "purchases": 17
    }
   },
   "227a9562a4cc": {
    "2026-11": {
-    "spend": 2121.42,
+    "spend": 2804.95,
     "revenue": 0,
     "purchases": 0
    }
   },
   "17086a285246": {
    "2026-11": {
-    "spend": 6031.98,
-    "revenue": 7736.26,
-    "purchases": 30
+    "spend": 6510.34,
+    "revenue": 9376.24,
+    "purchases": 32
    }
   },
   "a01053a266da": {
@@ -835,49 +835,56 @@
   },
   "8f7f04ade79e": {
    "2026-11": {
-    "spend": 2211.19,
+    "spend": 2867.34,
     "revenue": 0,
     "purchases": 0
    }
   },
   "9f736835f065": {
    "2026-11": {
-    "spend": 6227.57,
+    "spend": 7334.42,
     "revenue": 58122.94,
     "purchases": 29
    }
   },
   "bd027ddbdee9": {
    "2026-11": {
-    "spend": 520.8,
+    "spend": 956.14,
     "revenue": 0,
     "purchases": 0
    }
   },
   "02b90e25aa07": {
    "2026-11": {
-    "spend": 1674.78,
-    "revenue": 3231.29,
-    "purchases": 13
+    "spend": 2930.8,
+    "revenue": 6765.9,
+    "purchases": 24
    }
   },
   "2217c2acea48": {
    "2026-11": {
-    "spend": 776.3,
+    "spend": 1392.67,
     "revenue": 0,
     "purchases": 0
    }
   },
   "d28d0dfc83e6": {
    "2026-11": {
-    "spend": 1.5,
-    "revenue": 1203.92,
-    "purchases": 2
+    "spend": 2.22,
+    "revenue": 2723.92,
+    "purchases": 4
    }
   },
   "2abe651bfd29": {
    "2026-11": {
-    "spend": 265.52,
+    "spend": 806.2,
+    "revenue": 0,
+    "purchases": 0
+   }
+  },
+  "311c78d785ca": {
+   "2026-11": {
+    "spend": 1345.41,
     "revenue": 0,
     "purchases": 0
    }
@@ -886,8 +893,8 @@
  "finalMonths": [
   "2026-10"
  ],
- "accountsHigh": 68,
- "syncedThrough": "2026-11-28",
+ "accountsHigh": 70,
+ "syncedThrough": "2026-11-29",
  "cases": [
   {
    "key": "aea845ef56e1",
