@@ -3,7 +3,7 @@
 Salih Açıkgöz'ün kişisel sitesi (CV + portfolyo): https://salihacikgoz.com
 Statik HTML/CSS/JS, framework yok. Genel bilgi ve dosya listesi için `README.md`.
 
-Son güncelleme: 2026-11-26 (Çalıştığım markalar: 89 marka, yuvarlak logolar, sektör seçici, Jale + cpasturkiye kaynakları). Önceki: 2026-11-25 (vaka hikâyeleri, 2. makale, Yazılar ikonlu satırlar). Önceki: 2026-10-18 (İngilizce sürüm `/en/`). Önceki: 2026-10-17 (büyük görsel/hareket yenilemesi: ikonlar, bento, proje kapakları, cam
+Son güncelleme: 2026-12-25 (markalar 89 → 176, cpasturkiye.com referansları). Önceki: 2026-11-26 (Çalıştığım markalar: 89 marka, yuvarlak logolar, sektör seçici, Jale + cpasturkiye kaynakları). Önceki: 2026-11-25 (vaka hikâyeleri, 2. makale, Yazılar ikonlu satırlar). Önceki: 2026-10-18 (İngilizce sürüm `/en/`). Önceki: 2026-10-17 (büyük görsel/hareket yenilemesi: ikonlar, bento, proje kapakları, cam
 rakamlar, yüzen menü, açılış koreografisi, dev SA amblemli altbilgi; ayrıntılar "Hareketler ve
 görsel dil (2026-10-17)" maddesinde).
 Önceki: 2026-10-11 (sosyal medya ikonları, hareketler, firma/okul logoları, Markalar, WebP).
@@ -97,13 +97,13 @@ görsel dil (2026-10-17)" maddesinde).
    tutuldu ("Reklam/satış", eskiden "Satış başı reklam" iki satıra düşüyordu). Telefonda vaka şeridi
    ekran kenarına taşar: `.section.alt > *` kuralı margin'leri ezdiği için `.section.alt > .cases`
    ile yazıldı. Yeni etiket eklerken telefonda tek satıra sığmasına dikkat et.
-   Altında Çalıştığım Markalar (`.brands-title` "Çalıştığım markalardan bazıları", 2026-10-11): 89 Trendyol mağazası logosu (2026-11-26: 20 → 50 → 89), sabit ızgara
+   Altında Çalıştığım Markalar (`.brands-title` "Çalıştığım markalardan bazıları", 2026-10-11): 176 Trendyol mağazası logosu (2026-11-26: 20 → 50 → 89; 2026-12-25: 176, cpasturkiye.com `/api/settings` listesindeki 175 mağaza + sadece bizde olan Smartest Premium), sabit ızgara
    (`.brands-grid`, masaüstü 10 sütun, mobil 5 sütun), **yuvarlak** logolar (2026-11-26, tek tip görünsün diye), baştan renkli, hover'da kalkar;
    **açılışta ilk 20 (telefonda 15) logo**, gerisi `.brands-more` "Tümünü gör (50)" ile açılır (`.open`), sektör seçilince o sektörün hepsi (`.filtered`); GA4 `brands_more`; tıklayınca Trendyol
    mağazası açılır, GA4'e `brand_click` (`brand`). Liste cpasturkiye.com'daki "Reklamlarını CPAS
    Türkiye'nin yönettiği mağazalardan bazıları"ndan + **Jale'deki ACTIVE ve PAUSED müşteriler** (ONBOARDING hariç; kullanıcı: "hepsini ben yönetiyorum, iki taraftan toplayalım"; Jale'de mağaza kimliği yok, Trendyol aramasıyla eşleştirildi, logo = mağaza sayfasındaki `header.icon`, `cdn.dsmcdn.com/seller-store/uploads/<id>/…`; Gen Farma (cinsel sağlık) bilerek eklenmedi) (site Next.js'e geçti; liste artık `https://cpasturkiye.com/api/settings` > `references`, logolar `/api/logo?file=…&w=160`; takipçi sayısı tarayıcıda trendyol.com sekmesinden fetch ile); logolar `images/markalar/<slug>.webp` (160px).
    Sıra: Trendyol takipçi sayısı (çoktan aza; API `apigw.trendyol.com/discovery-sellerstore-gateway-service/api/follow/?sellerId=<id>`,
-   sadece trendyol.com sayfasından fetch edilebilir), **istisna: Diversey her zaman 2. sırada**
+   sadece trendyol.com sayfasından fetch edilebilir; `&countryCode=TR&culture=tr-TR&storefrontId=1&language=tr&channelId=1` şart, yoksa 400), **istisna: Diversey her zaman 2. sırada**
    (büyük marka, kullanıcı istedi). **Sektör filtresi (2026-11-25; 2026-11-26'dan beri kayan seçici):** tek kutu içinde sekmeler, degrade dolgu (`.brand-filter-ind`) seçilene kayar, **telefonda alt çizgili sekmeler** (kutusuz, sağ kenar sönük, seçilen ortaya kayar; denenip seçilmeyenler: kutusuz haplar, 2-3 satır, açılır menü), kısa etiketler (Moda, Bakım & Sağlık, Anne-Bebek, Gıda, Evcil Hayvan, Otomotiv) tek satır (`.brand-filters` > `.brand-filter[data-filter]`, HTML'de sabit,
    TR+EN), her `li`'de `data-sector` (giyim [etiket "Moda", takı dahil], ev, elektronik, kozmetik [etiket "Bakım & Sağlık"], bebek, gida, temizlik, evcil, otomotiv; "Diğer" sekmesi **olmasın**, her firmaya gerçek kategorisi verilir (kullanıcı, 2026-11-26); Jale kategorilerinden, Jale'de olmayanlar tahmin).
    Varsayılan "Tümü" = eski ızgara. GA4 `brand_filter` (`sector`). Yeni marka eklerken `data-sector` ver ve hap sayısını güncelle.
@@ -342,9 +342,7 @@ Hepsi yayında. Bu oturumda "Çalıştığım markalar" baştan ele alındı (ay
   seçenek, **her biri ayrı sekmede** gösterilerek seçildi — kullanıcı bu çalışma şeklini seviyor, tasarım işlerinde böyle devam et.
   Telefondan bakması için sadece deneme dosyalarını ayrı klasörden `--bind 0.0.0.0` ile sun (repo kökünü ağa açma, `.env` var).
 - Sektörler her firmanın Trendyol'da sattığı ürünlere bakılarak verildi; "Diğer" yok (Evcil Hayvan, Otomotiv ayrı sekme).
-**Açık kalanlar (markalar):** 8 firmanın Trendyol mağazası bulunamadı (Asua, Emir Koleksiyon, Favori Watches, Minimal Kolye,
-BM Beauty, Hubb Home, Saatçi Tevfik, İMA AVM) → kullanıcıdan mağaza bağlantısı bekleniyor. "Raşelkori Eşarpbone" =
-"Rachel Corrie Eşarp & Şal" mı, sorulacak. Gen Farma (cinsel sağlık) eklenmedi, kullanıcı karar verecek.
+**Açık kalanlar (markalar):** mağazası bulunamayan 8 firmadan 7'si ve Rachel Corrie 2026-12-25'te cpasturkiye.com listesinden eklendi; sadece Emir Koleksiyon yok. Gen Farma (cinsel sağlık) eklenmedi, kullanıcı karar verecek.
 cpasturkiye.com'da SEPETTENEVAR bağlantısı Ruxene mağazasına gidiyor (kullanıcı orada düzeltecek; bizde doğru: `-m-108928`).
 **Sıradaki öneri listesi** (kullanıcıya sunuldu, seçim bekleniyor): 1) İletişim'e WhatsApp + LinkedIn referansları (önerilen),
 2) projelere gerçek görsel (Hazume), 3) yeni vaka kartları (Meta toplamları bekleniyor).
